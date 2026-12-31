@@ -5,11 +5,11 @@ ruby '3.2.1'
 source 'https://rubygems.org'
 
 # Rails
-gem 'rails', '~> 6.1.7' # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
+gem 'rails', '~> 7.0.10' # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 
 # Booting Web Server
 gem 'bootsnap', '~> 1.16.0', require: false # Speed up application
-gem 'puma', '~> 6.1.0' # Use Puma as the app server
+gem 'puma', '~> 7.2.3' # Use Puma as the app server
 
 # Database
 gem 'pg', '~> 1.4.6' # Use postgresql as the database for Active Record
@@ -20,11 +20,11 @@ gem 'webpacker', '~> 5.4.4' # https://github.com/rails/webpacker
 
 # Auth
 gem 'cancancan', '~> 3.4.0' # Authorization, https://github.com/CanCanCommunity/cancancan
-gem 'devise', '~> 4.9.0' # User Login, https://github.com/plataformatec/devise
+gem 'devise', '~> 5.0.4' # User Login, https://github.com/plataformatec/devise
 gem 'rolify', '~> 6.0.1' # Role management, https://github.com/RolifyCommunity/rolify
 
 # Oauth2
-gem 'omniauth', '~> 2.1.1' # Omniauth, https://github.com/omniauth/omniauth
+gem 'omniauth', '~> 2.2.0' # Omniauth, https://github.com/omniauth/omniauth
 gem 'omniauth-facebook', '~> 9.0.0' # Facebook Omniauth, https://github.com/mkdynamic/omniauth-facebook
 # Omniauth & Rails CSRF intergration, https://github.com/cookpad/omniauth-rails_csrf_protection
 # See: https://github.com/omniauth/omniauth/wiki/Upgrading-to-2.0#rails
@@ -36,7 +36,7 @@ gem 'sitemap_generator', '~> 6.3.0' # Sitemap, https://github.com/kjvarga/sitema
 
 # I18n
 gem 'devise-i18n', '~> 1.11.0' # https://github.com/tigrish/devise-i18n
-gem 'rails-i18n', '~> 6.0' # https://github.com/svenfuchs/rails-i18n
+gem 'rails-i18n', '~> 7.0' # https://github.com/svenfuchs/rails-i18n
 
 # Facebook
 gem 'koala', '~> 3.4.0' # Facebook Graph API, https://github.com/arsduo/koala
